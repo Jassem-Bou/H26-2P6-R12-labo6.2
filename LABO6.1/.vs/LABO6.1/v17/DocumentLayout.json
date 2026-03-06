@@ -1,0 +1,239 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\EspaceLabo\\LABO6.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|c:\\espacelabo\\labo6.1\\labo6.1b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|solutionrelative:labo6.1b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F9472614-1AA2-41B3-A28C-1C31775625B5}|calculatrice\\calculatrice.csproj|c:\\espacelabo\\labo6.1\\calculatrice\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F9472614-1AA2-41B3-A28C-1C31775625B5}|calculatrice\\calculatrice.csproj|solutionrelative:calculatrice\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|c:\\espacelabo\\labo6.1\\labo6.1b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|solutionrelative:labo6.1b\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|c:\\espacelabo\\labo6.1\\labo6.1b\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|solutionrelative:labo6.1b\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|c:\\espacelabo\\labo6.1\\labo6.1b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|solutionrelative:labo6.1b\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|c:\\espacelabo\\labo6.1\\labo6.1b\\labo6.1b.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0DEBEA1C-86F4-47A6-BCDE-27BDB8294CB7}|labo6.1B\\labo6.1B.csproj|solutionrelative:labo6.1b\\labo6.1b.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|c:\\espacelabo\\labo6.1\\labo6.1a\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|solutionrelative:labo6.1a\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72AC0F8-BE48-4A84-9FEB-A808350BFAF7}|thermostat\\thermostat.csproj|c:\\espacelabo\\labo6.1\\thermostat\\thermo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A72AC0F8-BE48-4A84-9FEB-A808350BFAF7}|thermostat\\thermostat.csproj|solutionrelative:thermostat\\thermo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|c:\\espacelabo\\labo6.1\\labo6.1a\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|solutionrelative:labo6.1a\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|c:\\espacelabo\\labo6.1\\labo6.1a\\labo6.1a.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|solutionrelative:labo6.1a\\labo6.1a.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A72AC0F8-BE48-4A84-9FEB-A808350BFAF7}|thermostat\\thermostat.csproj|c:\\espacelabo\\labo6.1\\thermostat\\thermostat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A72AC0F8-BE48-4A84-9FEB-A808350BFAF7}|thermostat\\thermostat.csproj|solutionrelative:thermostat\\thermostat.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|c:\\espacelabo\\labo6.1\\labo6.1a\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|solutionrelative:labo6.1a\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|c:\\espacelabo\\labo6.1\\labo6.1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DC7BDC4-4B88-4F49-961A-A25FF6CA5F0D}|labo6.1A\\labo6.1A.csproj|solutionrelative:labo6.1a\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "thermo.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\thermostat\\thermo.cs",
+              "RelativeDocumentMoniker": "thermostat\\thermo.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\thermostat\\thermo.cs",
+              "RelativeToolTip": "thermostat\\thermo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T13:41:19.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "labo6.1A",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\labo6.1A.csproj",
+              "RelativeDocumentMoniker": "labo6.1A\\labo6.1A.csproj",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\labo6.1A.csproj",
+              "RelativeToolTip": "labo6.1A\\labo6.1A.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T13:41:57.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Form1.cs",
+              "RelativeDocumentMoniker": "labo6.1A\\Form1.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Form1.cs",
+              "RelativeToolTip": "labo6.1A\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T13:42:47.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "labo6.1B",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\labo6.1B.csproj",
+              "RelativeDocumentMoniker": "labo6.1B\\labo6.1B.csproj",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\labo6.1B.csproj",
+              "RelativeToolTip": "labo6.1B\\labo6.1B.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T14:21:01.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\calculatrice\\Class1.cs",
+              "RelativeDocumentMoniker": "calculatrice\\Class1.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\calculatrice\\Class1.cs",
+              "RelativeToolTip": "calculatrice\\Class1.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:21:27.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Conception]",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Form1.cs",
+              "RelativeDocumentMoniker": "labo6.1B\\Form1.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Form1.cs [Conception]",
+              "RelativeToolTip": "labo6.1B\\Form1.cs [Conception]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:15:18.737Z",
+              "EditorCaption": " [Conception]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "thermostat",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\thermostat\\thermostat.csproj",
+              "RelativeDocumentMoniker": "thermostat\\thermostat.csproj",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\thermostat\\thermostat.csproj",
+              "RelativeToolTip": "thermostat\\thermostat.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-06T13:58:11.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Program.cs",
+              "RelativeDocumentMoniker": "labo6.1B\\Program.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Program.cs",
+              "RelativeToolTip": "labo6.1B\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:36:29.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "labo6.1B\\Form1.Designer.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Form1.Designer.cs",
+              "RelativeToolTip": "labo6.1B\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:43:03.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Form1.cs",
+              "RelativeDocumentMoniker": "labo6.1B\\Form1.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1B\\Form1.cs",
+              "RelativeToolTip": "labo6.1B\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T14:21:56.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "labo6.1A\\Form1.Designer.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Form1.Designer.cs",
+              "RelativeToolTip": "labo6.1A\\Form1.Designer.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAIAwwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T13:42:18.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Program.cs",
+              "RelativeDocumentMoniker": "labo6.1A\\Program.cs",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Program.cs",
+              "RelativeToolTip": "labo6.1A\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T13:42:39.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Form1.resx",
+              "RelativeDocumentMoniker": "labo6.1A\\Form1.resx",
+              "ToolTip": "C:\\EspaceLabo\\LABO6.1\\labo6.1A\\Form1.resx",
+              "RelativeToolTip": "labo6.1A\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-03-06T13:58:09.891Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

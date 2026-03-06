@@ -1,0 +1,11 @@
+C:\EspaceLabo\LABO6.1\thermostat\bin\Debug\net8.0\thermostat.deps.json
+C:\EspaceLabo\LABO6.1\thermostat\bin\Debug\net8.0\thermostat.dll
+C:\EspaceLabo\LABO6.1\thermostat\bin\Debug\net8.0\thermostat.pdb
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\thermostat.GeneratedMSBuildEditorConfig.editorconfig
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\thermostat.AssemblyInfoInputs.cache
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\thermostat.AssemblyInfo.cs
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\thermostat.csproj.CoreCompileInputs.cache
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\thermostat.dll
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\refint\thermostat.dll
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\thermostat.pdb
+C:\EspaceLabo\LABO6.1\thermostat\obj\Debug\net8.0\ref\thermostat.dll
